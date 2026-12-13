@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freebunker93-lab.github.io/us-stock-tax-calculator/sitemap.xml
